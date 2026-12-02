@@ -245,29 +245,60 @@ main {
         margin: 20px auto;
     }
 
+    /* TÍTULO PRINCIPAL */
+    h2 {
+        font-size: 32px;
+        line-height: 1.2;
+        padding: 0 10px;
+    }
+
+    h2 span {
+        font-size: inherit;
+    }
+
+    body > h3 {
+        font-size: 14px;
+        padding: 0 12px;
+    }
+
+    
+    .search {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .search input {
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    
     main {
         width: 100%;
         min-height: 100vh;
         padding: 25px 15px;
     }
 
+    
     .section {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 12px;
         width: 100%;
+        overflow-x: auto;
+        padding: 5px 0 15px;
     }
 
     .section button {
-        width: 100%;
-        height: 80px;
-        padding: 10px;
-        border-radius: 18px;
-        font-size: 13px;
+        flex: 0 0 105px;
+        height: 65px;
+        padding: 8px;
+        border-radius: 15px;
+        font-size: 12px;
     }
 
     .section button h3 {
-        font-size: 14px;
+        font-size: 12px;
     }
 
 }
