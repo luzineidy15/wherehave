@@ -220,8 +220,8 @@ main {
         font-size: 12px;
     }
 
-    
   
+
     h2 {
         font-size: 32px;
         line-height: 1.2;
@@ -237,7 +237,7 @@ main {
         padding: 0 12px;
     }
 
-    
+    /* BARRA DE PESQUISA */
     .search {
         width: 90%;
         margin: 20px auto;
@@ -248,14 +248,14 @@ main {
         margin: 20px auto;
     }
 
-    
+    /* CONTEÚDO PRINCIPAL */
     main {
         width: 100%;
         min-height: 100vh;
         padding: 25px 15px;
     }
 
-    
+    /* CATEGORIAS */
     .section {
         display: flex;
         flex-wrap: nowrap;
